@@ -28,10 +28,11 @@ latest_posts:
 ---
 
 My primary mathematical interests lie in algebra.
-I'm currently doing a [DRP](https://www.ucsbdrp.org/) project with [Jitendra Rathore](https://sites.google.com/view/jitendra-rathore/) on algebraic geometry.
-I'm reading from [Algebraic Geometry I](https://link.springer.com/book/10.1007/978-3-658-30733-2) by Gortz & Wedhorn.
+In Winter/Spring 2026 I did a [DRP](https://www.ucsbdrp.org/) project with [Jitendra Rathore](https://sites.google.com/view/jitendra-rathore/) on algebraic geometry.
+I read from [Algebraic Geometry I](https://link.springer.com/book/10.1007/978-3-658-30733-2) by Gortz & Wedhorn.
+At the end of the program, I gave a conference-style poster presentation, and my poster can be found at [this link](/assets/pdf/drp26poster.pdf).
 
-I am also interested in probability and took a [Math for Data Science & Machine Learning](https://web.atzberger.org/pmwiki_intranet/index.php?n=Teaching2026WinterCS120ML.Homepage?setskin=atzbergerClassSkin2) course in the College of Creative Studies last quarter.
+I am also interested in probability and took a [Math for Data Science & Machine Learning](https://web.atzberger.org/pmwiki_intranet/index.php?n=Teaching2026WinterCS120ML.Homepage?setskin=atzbergerClassSkin2) course in the College of Creative Studies last year.
 
 I was previously a grader for [Math 191](https://catalog.ucsb.edu/courses/CEvQdR05BQ0WCyK38ovL) at UCSB.
 
